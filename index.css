@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6,p {
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    margin-bottom: 24px;
+    font-weight: 400;
+}
+
+p {
+    text-transform: uppercase;
+    font-family: 'Roboto', sans-serif;
+}
+
+.wrapper {
+    width: 100%;
+    background-color: #fff;
+    height: 100vh;
+    margin: auto;
+    position: relative;
+    display: flex;
+}
+
+.wrapper .bottom-image {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.wrapper .birthday-flag {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.wrapper .words-wrapper {
+    text-align: center;
+    margin: auto;
+}
+
+@media screen and (min-width: 768px) {
+    .wrapper {
+        max-width: 360px;
+    }
+}
